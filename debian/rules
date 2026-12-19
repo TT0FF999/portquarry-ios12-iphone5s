@@ -1,0 +1,5 @@
+#!/usr/make/make -f
+# -*- makefile -*-
+
+%:
+	dh $@

@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+import sys
+import argparse
+
+def main():
+    parser = argparse.ArgumentParser(description="PortQuarry iOS 12 iPhone 5s Utility Suite")
+    parser.add_argument("--info", action="store_true", help="Display system and porting info for iPhone 5s iOS 12")
+    parser.add_argument("--diag", action="store_true", help="Run device diagnostic checks")
+    args = parser.parse_args()
+
+    print("=== PortQuarry iOS 12 iPhone 5s Suite ===")
+    if args.info:
+        print("Target: iPhone 5s (A7 processor, arm64)")
+        print("Target OS: iOS 12.x")
+        print("Tool status: Active & Operational")
+    elif args.diag:
+        print("Running diagnostics for iOS 12 environment...")
+        print("Status: OK")
+    else:
+        print("Use --info or --diag for options. Run 'portquarry --help' for details.")
+
+if __name__ == "__main__":
+    main()

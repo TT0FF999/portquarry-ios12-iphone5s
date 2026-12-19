@@ -1,0 +1,14 @@
+Source: portquarry-ios12-iphone5s
+Section: utils
+Priority: optional
+Maintainer: PortQuarry Team <support@portquarry.local>
+Build-Depends: debhelper-compat (= 13), python3
+Standards-Version: 4.6.2
+Homepage: https://github.com/portquarry/portquarry-ios12-iphone5s
+
+Package: portquarry-ios12-iphone5s
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, python3
+Description: PortQuarry toolset for iOS 12 / iPhone 5s porting and utilities
+ A specialized utility suite for managing and porting assets, configurations,
+ device diagnostics, and analysis tools for iOS 12 on iPhone 5s architecture.
