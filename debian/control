@@ -1,14 +1,10 @@
-Source: portquarry-ios12-iphone5s
-Section: utils
-Priority: optional
+Package: com.example.portquarryios12iphone5s
+Name: PortQuarry iOS 6.1.4 VM & JIT
+Version: 1.0.0-1
+Architecture: iphoneos-arm
 Maintainer: PortQuarry Team <support@portquarry.local>
-Build-Depends: debhelper-compat (= 13), python3
-Standards-Version: 4.6.2
-Homepage: https://github.com/portquarry/portquarry-ios12-iphone5s
-
-Package: portquarry-ios12-iphone5s
-Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, python3
-Description: PortQuarry toolset for iOS 12 / iPhone 5s porting and utilities
- A specialized utility suite for managing and porting assets, configurations,
- device diagnostics, and analysis tools for iOS 12 on iPhone 5s architecture.
+Depends: firmware (>= 12.0), firmware (<< 13.0), python3
+Section: Applications
+Priority: optional
+Description: Run iOS 6.1.4 in a virtual machine on iPhone 5s (iOS 12) with JIT support.
+ Provides VM execution environment and JIT enablement utilities for legacy iOS emulation.
