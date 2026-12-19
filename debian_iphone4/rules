@@ -1,3 +1,0 @@
-#!/usr/make/make -f
-%:
-	dh $@
