@@ -1,0 +1,10 @@
+Package: com.example.portquarryios6iphone4
+Name: PortQuarry iOS 6.0 for iPhone 4
+Version: 1.0.0-1
+Architecture: iphoneos-arm
+Maintainer: PortQuarry Team <support@portquarry.local>
+Depends: firmware (>= 6.0), firmware (<< 7.0), python3
+Section: Applications
+Priority: optional
+Description: Native PortQuarry suite for iPhone 4 running iOS 6.0.
+ Optimized for Apple A4 processor (armv7) with native JIT execution and Setup Assistant support.
