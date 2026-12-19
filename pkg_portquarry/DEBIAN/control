@@ -1,0 +1,12 @@
+Package: dev.portquarry.ios
+Name: PortQuarry (iOS 12 + Keys & JIT)
+Version: 0.6.0+ios12
+Architecture: iphoneos-arm
+Description: Native-aspect fullscreen iOS 6.1.4 runner for jailbroken iOS 12 arm64 devices with automatic JIT and physical button support.
+Maintainer: PortQuarry <noreply@portquarry.dev>
+Author: PortQuarry
+Section: Applications
+Depends: mobilesubstrate
+Conflicts: dev.portquarry.keys
+Replaces: dev.portquarry.keys
+Provides: dev.portquarry.keys

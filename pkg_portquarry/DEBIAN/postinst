@@ -1,0 +1,7 @@
+#!/bin/sh
+chmod 0755 /Applications/PortQuarry.app/PortQuarry 2>/dev/null || true
+if command -v uicache >/dev/null 2>&1; then
+    uicache -p /Applications/PortQuarry.app >/dev/null 2>&1 || uicache >/dev/null 2>&1 || true
+fi
+echo "PortQuarry installed. Please respring SpringBoard to activate physical hardware button mapping."
+exit 0

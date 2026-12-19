@@ -1,4 +1,4 @@
-name: Release PortQuarry iOS 12 .deb Packages
+name: Build and Release Official PortQuarry .deb
 
 on:
   push:
@@ -9,23 +9,28 @@ permissions:
   contents: write
 
 jobs:
-  release:
+  build-and-release:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: List Release Assets
+      - name: Install Build Dependencies
         run: |
-          ls -la *.deb
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev build-essential
 
-      - name: Create GitHub Release and Upload Debs
+      - name: Make Build Script Executable
+        run: chmod +x build_deb.sh
+
+      - name: Build Official Debian Package
+        run: |
+          ./build_deb.sh
+
+      - name: Create GitHub Release and Upload Deb
         uses: softprops/action-gh-release@v2
         with:
-          files: |
-            PortQuarry-0.6.0+ios12-iphoneos-arm.deb
-            PortQuarryKeys-0.6.0+ios12-iphoneos-arm.deb
-            *.sha256
+          files: portquarry-ios12-iphone5s_1.0.0-1_iphoneos-arm.deb
           generate_release_notes: true
           fail_on_files_exist: true
         env:
